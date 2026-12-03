@@ -7,7 +7,7 @@
 import { SITE_URL } from './metadata'
 import { PAGES } from '@/lib/mo/site'
 
-const PAGE_KEYS = ['home', 'about', 'experience', 'photo', 'projects', 'book', 'contact', 'privacy']
+const PAGE_KEYS = ['home', 'about', 'experience', 'cv', 'photo', 'projects', 'book', 'contact', 'privacy']
 
 /** All sitemap URLs with lastModified and TR/EN alternates */
 export function getSitemapUrls() {
